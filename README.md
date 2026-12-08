@@ -3,6 +3,8 @@ CUDA files for CC 1.1 (2008 NVIDIA) systems. No double precision. Just fun.
 
 Need CUDA toolkit. For actually running on CC 1.1 the highest you can go is 5.5 but I recommend 4.2.
 
+Also check that nvcc is in your path. All the CLI ones work on Windows and Linux, but GUI ones only tested on Linux.
+
 ## Compile the regular versions
 
 `nvcc -arch=sm_11 -c filename.cu -o filename`
